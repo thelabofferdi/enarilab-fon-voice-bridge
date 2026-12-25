@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+websockets>=13
+torch>=2.4
+transformers==4.48.3
+sentencepiece==0.2.3
